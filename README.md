@@ -22,3 +22,20 @@ Virtual camera output needs a virtual camera driver (for example the one install
 
 - 일부 기능은 처음 쓸 때 모델 파일을 `~/.webcam_enhancer` 로 내려받습니다: YuNet 얼굴 검출기(opencv/opencv_zoo), MediaPipe 셀피 분할 모델(Google). 해당 모델은 이 저장소 라이선스가 아니라 각자의 라이선스를 따릅니다.
 - 화질과 프레임은 카메라·PC 사양에 따라 달라집니다.
+
+## Status / 상태
+
+- Not actively maintained. Issues and pull requests may not be answered.
+- Code was written with the help of AI tools. Tested only on a limited set of PCs.
+- Read the source before running, and use at your own risk.
+
+- 적극적으로 유지보수하지 않습니다. 이슈·PR에 응답하지 않을 수 있습니다.
+- 코드는 AI 도구를 활용해 작성했고, 일부 PC에서만 시험했습니다.
+- 실행 전 소스를 확인하고, 사용에 따른 책임은 사용자에게 있습니다.
+
+## License / 라이선스
+
+MIT — see [LICENSE](LICENSE). Provided "AS IS", without warranty of any kind.
+MIT 라이선스. 어떠한 보증 없이 "있는 그대로(AS IS)" 제공됩니다.
+
+Part of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation). Originally published in [sjw0328/archive](https://github.com/sjw0328/archive).
